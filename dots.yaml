@@ -2,7 +2,7 @@
 #
 # El motor solo conoce la forma de este fichero. Lo de dentro (perfiles,
 # paquetes, dotfiles) es tuyo: cámbialo a tu gusto. La referencia completa está en
-# https://github.com/kreikol/dotsmithy/tree/main/docs
+# https://dotsmithy.github.io/dotsmithy/
 version: 1
 
 # --- Dimensiones: los ejes en los que varían tus máquinas ---

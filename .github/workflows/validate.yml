@@ -19,7 +19,7 @@ permissions:
 jobs:
   validate:
     name: manifiesto + link por perfil
-    if: github.event_name != 'schedule' || github.repository == 'kreikol/dotsmithy-content-template'
+    if: github.event_name != 'schedule' || github.repository == 'dotsmithy/content-template'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -28,7 +28,7 @@ jobs:
       # que en una máquina de verdad.
       - name: instalar dots
         run: |
-          curl -fsSL https://raw.githubusercontent.com/kreikol/dotsmithy/main/script/install.sh \
+          curl -fsSL https://raw.githubusercontent.com/dotsmithy/dotsmithy/main/script/install.sh \
             | DOTS_BIN="$RUNNER_TEMP/bin" bash
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
           "$RUNNER_TEMP/bin/dots" --version
@@ -52,7 +52,7 @@ jobs:
     # El init completo (paquetes y hooks incluidos) en una Fedora limpia. Solo en
     # la plantilla: en tu repo, con tus paquetes y hooks de verdad, sería lento y
     # depende de cosas (systemd, red...) que un contenedor de CI no tiene.
-    if: github.repository == 'kreikol/dotsmithy-content-template'
+    if: github.repository == 'dotsmithy/content-template'
     name: init completo en Fedora
     needs: validate
     runs-on: ubuntu-latest
@@ -60,7 +60,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: instalar dots
         run: |
-          curl -fsSL https://raw.githubusercontent.com/kreikol/dotsmithy/main/script/install.sh \
+          curl -fsSL https://raw.githubusercontent.com/dotsmithy/dotsmithy/main/script/install.sh \
             | DOTS_BIN="$PWD/.bin" bash
           cp .bin/dots ./dots
       # En un contenedor, /etc/hostname es un bind mount del runtime y no se puede

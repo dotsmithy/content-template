@@ -1,6 +1,6 @@
-# dotsmithy-content-template
+# content-template
 
-Plantilla para crear tu repo de contenido de [dotsmithy](https://github.com/kreikol/dotsmithy):
+Plantilla para crear tu repo de contenido de [dotsmithy](https://github.com/dotsmithy/dotsmithy):
 el sitio donde viven tus dotfiles, tus listas de paquetes y tus perfiles de máquina.
 dotsmithy es el motor que lo aplica; este repo es lo tuyo.
 
@@ -13,7 +13,7 @@ Tus dotfiles son cosa tuya, así que lo normal es que tu repo sea **privado**.
 - Desde la terminal:
 
   ```sh
-  gh repo create mis-dots --template kreikol/dotsmithy-content-template --private --clone
+  gh repo create mis-dots --template dotsmithy/content-template --private --clone
   ```
 
 Sale con un solo commit y sin ningún vínculo con la plantilla: a partir de ahí es
@@ -64,5 +64,5 @@ Todos aceptan `--dry-run` (`-n`) para ver qué harían sin hacerlo.
 
 ## Más
 
-- El motor y cómo instalarlo: <https://github.com/kreikol/dotsmithy>
-- La documentación de uso: <https://github.com/kreikol/dotsmithy/tree/main/docs>
+- El motor y cómo instalarlo: <https://github.com/dotsmithy/dotsmithy>
+- La documentación de uso: <https://dotsmithy.github.io/dotsmithy/>
